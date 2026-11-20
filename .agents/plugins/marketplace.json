@@ -1,0 +1,20 @@
+{
+  "name": "litebackup",
+  "interface": {
+    "displayName": "Litebackup"
+  },
+  "plugins": [
+    {
+      "name": "litebackup",
+      "source": {
+        "source": "local",
+        "path": "./litebackup"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

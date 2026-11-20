@@ -1,0 +1,55 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "litebackup",
+  "version": "1.0.0",
+  "description": "Check your Litebackup SQLite backups from a conversation: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk.",
+  "author": {
+    "name": "Litebackup",
+    "url": "https://litebackup.com"
+  },
+  "homepage": "https://litebackup.com/docs/mcp",
+  "repository": "https://github.com/litebackup/plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sqlite",
+    "backup",
+    "restore",
+    "database"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Litebackup",
+        "shortDescription": "Check your SQLite backups",
+        "longDescription": "Litebackup backs up SQLite databases continuously, first to a Litebackup server and then to your own buckets. This plugin connects to the Litebackup instances on your account and answers questions about them: which databases are backed up, how far behind the bucket copy is, which machine writes each database, the versions a database can be restored to and when each was made, the machines that sync, the backup policies, and the free space on the server's disk.\n\nAdmins can also undelete a deleted database before it is purged and create invite links for new users. Every call acts as you, with your rights on that instance; people who are not users of an instance see nothing in it.\n\nThe plugin does not restore databases, delete anything, change policies, or read the contents of your databases. Restoring a version runs on the machine that holds the database, with the litebackup restore command, and the plugin gives you that command with the right version or time.",
+        "developerName": "Litebackup",
+        "category": "Developer Tools",
+        "capabilities": [
+          "List databases and their backup state",
+          "List the versions a database can be restored to",
+          "Show which machine writes a database",
+          "List machines, users, and backup policies",
+          "Show the server's disk and free-space reserve",
+          "Undelete a deleted database (admins)",
+          "Create an invite link (admins)"
+        ],
+        "websiteURL": "https://litebackup.com",
+        "supportURL": "https://litebackup.com/support",
+        "privacyPolicyURL": "https://litebackup.com/privacy",
+        "termsOfServiceURL": "https://litebackup.com/terms",
+        "defaultPrompt": [
+          "Are all my databases backed up to a bucket?",
+          "Which versions of my app database can I restore from yesterday?",
+          "How much free space is left on my Litebackup server?"
+        ],
+        "brandColor": "#245EDB",
+        "brandColorDark": "#7FA6F5",
+        "composerIcon": "./assets/logo.svg",
+        "composerIconDark": "./assets/logo-dark.svg",
+        "logo": "./assets/logo.svg",
+        "logoDark": "./assets/logo-dark.svg"
+      },
+      "onboardingSkill": "./skills/connect-litebackup/SKILL.md"
+    }
+  }
+}

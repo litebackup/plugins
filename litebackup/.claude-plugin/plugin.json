@@ -1,0 +1,20 @@
+{
+  "name": "litebackup",
+  "displayName": "Litebackup",
+  "version": "1.0.0",
+  "description": "Check your Litebackup SQLite backups from a conversation: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk.",
+  "author": {
+    "name": "Litebackup",
+    "url": "https://litebackup.com"
+  },
+  "homepage": "https://litebackup.com/docs/mcp",
+  "repository": "https://github.com/litebackup/plugins",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sqlite",
+    "backup",
+    "restore",
+    "database"
+  ],
+  "privacyPolicyUrl": "https://litebackup.com/privacy"
+}

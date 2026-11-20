@@ -1,0 +1,17 @@
+{
+  "name": "litebackup",
+  "owner": {
+    "name": "Litebackup",
+    "url": "https://litebackup.com"
+  },
+  "metadata": {
+    "description": "Plugins for Litebackup, continuous SQLite backups."
+  },
+  "plugins": [
+    {
+      "name": "litebackup",
+      "source": "./litebackup",
+      "description": "Check your Litebackup SQLite backups: backup state, versions to restore, machines, policies, and the server's disk."
+    }
+  ]
+}
