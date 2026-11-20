@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "litebackup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check your Litebackup SQLite backups from a conversation: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk.",
   "author": {
     "name": "Litebackup",
