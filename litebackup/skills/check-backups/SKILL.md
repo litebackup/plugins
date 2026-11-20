@@ -27,7 +27,7 @@ version.
      these first.
    - No `synced_server` time in the last day for a database the user
      expects to change: its machine may have stopped syncing.
-5. Call `show_disk_usage`. Report free space against `reserve_bytes`. Below
+5. If the user is an admin, call `show_disk_usage` (it refuses other users). Report free space against `reserve_bytes`. Below
    the reserve, the server refuses new uploads.
 6. If any database looks stopped, call `list_machines` and report machines
    whose `last_seen` is old.

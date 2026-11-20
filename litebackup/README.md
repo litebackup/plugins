@@ -64,7 +64,7 @@ operate and secure the service. See the
 ## Support
 
 [litebackup.com/support](https://litebackup.com/support) and the
-[MCP documentation](https://litebackup.com/docs/mcp).
+[MCP documentation](https://litebackup.com/mcp).
 
 ## License
 

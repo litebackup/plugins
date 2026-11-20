@@ -7,7 +7,7 @@
     "name": "Litebackup",
     "url": "https://litebackup.com"
   },
-  "homepage": "https://litebackup.com/docs/mcp",
+  "homepage": "https://litebackup.com/mcp",
   "repository": "https://github.com/litebackup/plugins",
   "license": "Apache-2.0",
   "keywords": [
