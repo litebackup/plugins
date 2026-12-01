@@ -1,8 +1,8 @@
 {
   "name": "litebackup",
   "displayName": "Litebackup",
-  "version": "1.0.1",
-  "description": "Check your Litebackup SQLite backups from a conversation: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk.",
+  "version": "1.11.0",
+  "description": "Check SQLite backups and query live databases or retained versions from Claude, ChatGPT, and Codex.",
   "author": {
     "name": "Litebackup",
     "url": "https://litebackup.com"

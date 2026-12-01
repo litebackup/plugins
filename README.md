@@ -1,11 +1,12 @@
 # Litebackup plugins
 
-Plugins that connect Claude, ChatGPT, and Codex to
-[Litebackup](https://litebackup.com), continuous backups for SQLite.
+Use Claude, ChatGPT, or Codex to work with your SQLite databases.
+[Litebackup](https://litebackup.com) adds continuous backups, live read replicas,
+and automatic failover while your app keeps its SQLite driver.
 
 | Plugin | What it does |
 |---|---|
-| [`litebackup`](litebackup/) | Check your backups: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk. |
+| [`litebackup`](litebackup/) | Check which databases have reached your bucket, find a version to restore, or query rows in Live or a backup. Writes require permission and apply to Live. |
 
 ## Install
 
@@ -16,9 +17,9 @@ In Claude Code:
 /plugin install litebackup@litebackup
 ```
 
-In claude.ai, ChatGPT, and Codex, find Litebackup in the app's plugin
-directory, or add this repository as a marketplace. The plugin connects to
-`https://mcp.litebackup.com/mcp` and signs in with your Litebackup account.
+The connector is available at `https://mcp.litebackup.com/mcp`. In a client
+that supports remote MCP servers, add that URL and sign in with your
+Litebackup account.
 
 ## License
 

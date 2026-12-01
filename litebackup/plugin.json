@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "litebackup",
-  "version": "1.0.1",
-  "description": "Check your Litebackup SQLite backups from a conversation: which databases are backed up to the server and to buckets, the versions each one can be restored to, the machines that sync, backup policies, and the server's disk.",
+  "version": "1.11.0",
+  "description": "Check SQLite backups and query live databases or retained versions from Claude, ChatGPT, and Codex.",
   "author": {
     "name": "Litebackup",
     "url": "https://litebackup.com"
@@ -20,15 +20,17 @@
     "com.openai": {
       "interface": {
         "displayName": "Litebackup",
-        "shortDescription": "Check your SQLite backups",
-        "longDescription": "Litebackup backs up SQLite databases continuously, first to a Litebackup server and then to your own buckets. This plugin connects to the Litebackup instances on your account and answers questions about them: which databases are backed up, how far behind the bucket copy is, which machine writes each database, the versions a database can be restored to and when each was made, the machines that sync, the backup policies, and the free space on the server's disk.\n\nAdmins can also undelete a deleted database before it is purged and create invite links for new users. Every call acts as you, with your rights on that instance; people who are not users of an instance see nothing in it.\n\nThe plugin does not restore databases, delete anything, change policies, or read the contents of your databases. Restoring a version runs on the machine that holds the database, with the litebackup restore command, and the plugin gives you that command with the right version or time.",
+        "shortDescription": "Check backups and query SQLite",
+        "longDescription": "Litebackup adds continuous backups, live read replicas, and automatic failover to SQLite. Backups go to your server and your own buckets. This plugin connects to the Litebackup instances on your account and answers questions about them: which databases are backed up, how far behind the bucket copy is, which machine writes each database, the versions a database can be restored to and when each was made, the machines that sync, the retention policies, and the free space on the server's disk.\n\nAdmins can also undelete a deleted database before it is purged and list, create, or revoke invite links for new users. Every call acts as you, with your rights on that instance; people who are not users of an instance see nothing in it.\n\nRead SQL queries can return rows from live databases and backup versions. With write permission, SQL can change or delete live data within your access. Restoring a version runs on the machine that holds the database, with the litebackup restore command, or with litebackup revert to roll the database back, and the plugin gives you that command with the right version or time.",
         "developerName": "Litebackup",
         "category": "Developer Tools",
         "capabilities": [
+          "Query live databases and retained backup versions",
+          "Change live data with write permission",
           "List databases and their backup state",
           "List the versions a database can be restored to",
           "Show which machine writes a database",
-          "List machines, users, and backup policies",
+          "List machines, users, and retention policies",
           "Show the server's disk and free-space reserve",
           "Undelete a deleted database (admins)",
           "Create an invite link (admins)"

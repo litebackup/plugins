@@ -5,13 +5,13 @@
     "url": "https://litebackup.com"
   },
   "metadata": {
-    "description": "Plugins for Litebackup, continuous SQLite backups."
+    "description": "Connect to the SQLite databases and backups on your Litebackup server."
   },
   "plugins": [
     {
       "name": "litebackup",
       "source": "./litebackup",
-      "description": "Check your Litebackup SQLite backups: backup state, versions to restore, machines, policies, and the server's disk."
+      "description": "Check SQLite backups and query live databases or retained versions from Claude, ChatGPT, and Codex."
     }
   ]
 }

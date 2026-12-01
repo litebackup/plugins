@@ -24,8 +24,8 @@ version number of 0 means there is none yet.
      synced it, so there is no backup anywhere. List these first, with when
      the database was created.
    - **Only on the server:** `synced_cloud.version` is below
-     `synced_server.version`. With `archive_due` in the future it is waiting
-     for the archive delay, which is expected; with `archive_due` in the
+     `synced_server.version`. With `next_archive` in the future it is waiting
+     for the archive delay, which is expected; with `next_archive` in the
      past it is overdue, so list it next.
    - **Backed up to a bucket:** `synced_cloud.version` is above 0 and equal
      to `synced_server.version`.
@@ -37,7 +37,7 @@ version number of 0 means there is none yet.
    users). Report free space against `reserve_bytes`. Below the reserve, the
    server refuses new uploads.
 6. If any database looks stopped, call `list_machines` and report machines
-   whose `last_seen` is old.
+   whose `used` is old.
 
 ## Answer
 

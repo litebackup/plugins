@@ -6,8 +6,9 @@ description: Set up the Litebackup plugin after installing it. Use when the user
 # Connect Litebackup
 
 1. The Litebackup connector signs in with the user's Litebackup account. The
-   sign-in page lists what the connection may do: see backups, and, if the
-   user allows it, undelete databases and create invite links.
+   sign-in page describes the access it requests. Read access can return rows
+   from live databases and backups. Write access can change live data. Admins
+   with write access can also undelete databases and manage invite links.
 2. Once connected, call `list_instances`. If there are none, the account has
    no Litebackup instance yet; point the user to https://litebackup.com/docs.
 3. Call `show_server` for each instance and report its name, its version,
