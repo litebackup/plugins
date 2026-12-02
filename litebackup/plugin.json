@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "litebackup",
-  "version": "1.11.0",
+  "version": "1.17.0",
   "description": "Check SQLite backups and query live databases or retained versions from Claude, ChatGPT, and Codex.",
   "author": {
     "name": "Litebackup",

@@ -3,7 +3,18 @@
   "mcpServers": {
     "litebackup": {
       "type": "streamable-http",
-      "url": "https://mcp.litebackup.com/mcp"
+      "url": "https://mcp.litebackup.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "cimd"
+            },
+            "oidcEnabled": false
+          }
+        }
+      }
     }
   }
 }
